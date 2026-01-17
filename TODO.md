@@ -1,0 +1,1 @@
+- [x] Fix formatting in EventController.php: indentation, spaces, misplaced comment
