@@ -12,11 +12,9 @@ public function up(): void {
             $table->string('title');
             $table->text('description');
             $table->datetime('date');
-             $table->string('lieu');
-              
-
+            $table->string('lieu');
             $table->string('location');
-$table->foreignId('organisateur_id')->constrained('users');
+$table->foreignId('organisateur_id')->constrained('users')->cascadeOnDelete();
 $table->foreignId('categorie_id')->constrained();
 
             $table->timestamps();
